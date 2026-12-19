@@ -38,9 +38,9 @@
     "IMG_DOWNLOAD_HASH":  "F1CBC25121CDBE9D037FED327B6B810C",
     "IMG_BUILD_DIR":  "Img-2.1.1",
 
-    "TDOM_DOWNLOAD_URL":  "https://core.tcl-lang.org/tdom/tarball/tDom-0-9-6.tar.gz",
+    "TDOM_DOWNLOAD_URL":  "https://core.tcl-lang.org/tdom/tarball/tdom-0-9-6/tDom-0-9-6.tar.gz",
     "TDOM_DOWNLOAD_FILE":  "tDom-0-9-6.tar.gz",
-    "TDOM_DOWNLOAD_HASH":  "93b4b00faae016439629589b761a9a9f",
+    "TDOM_DOWNLOAD_HASH":  "C48A6A9D16F9DC04F360016870EA8AC6",
     "TDOM_BUILD_DIR":  "tDom-0-9-6",
 
     "TKTABLE_DOWNLOAD_URL":  "https://github.com/bohagan1/TkTable/releases/download/tktable-2-12-2/Tktable2.12.2.tar.gz",
