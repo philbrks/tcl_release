@@ -1,6 +1,6 @@
 ﻿{
     "TCLSH":  "C:\\Tcl-tk\\bin\\tclsh91.exe",
-    "TCL_MAJOR_MINOR":  "9.1.1",
+    "TCL_MAJOR_MINOR":  "9.1",
     "TCL_DOWNLOAD_URL":  "http://prdownloads.sourceforge.net/tcl/tcl9.1.1rc0-src.tar.gz",
     "TCL_DOWNLOAD_FILE":  "tcl9.1.1rc0-src.tar.gz",
     "TCL_DOWNLOAD_HASH":  "885272001B3148355062B570912FFD89",
