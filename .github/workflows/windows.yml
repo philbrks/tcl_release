@@ -155,7 +155,7 @@ jobs:
                   echo "Verifying $DownloadFile"
                   $FileHash = (Get-FileHash $DownloadFile -Algorithm MD5).HASH
                   if ( $FileHash -ne $DownloadHash ) {
-                      Write-Error "MD5 hash check failed for $DownloadFile"
+                      Write-Error "MD5 hash check failed for $DownloadFile\n Expected: ${FileHash}\nObserved: ${DownloadHash}\n"
                       throw 14
                   }
               }
