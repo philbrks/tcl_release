@@ -66,5 +66,5 @@
     "OSSL_DOWNLOAD_URL":  "https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz",
     "OSSL_BUILD_DIR": "openssl-4.1.1",
     "OSSL_DOWNLOAD_FILE": "openssl-4.1.1.tar.gz",
-    "OSSL_DOWNLOAD_HASH": "1BB3506C580865A0A464E09288AC157E"
+    "OSSL_DOWNLOAD_HASH": "3878f92f7a4b22c315e767a6243d3728"
 }
