@@ -13,10 +13,10 @@
     "TK_VERSION":  "9.1.main",
     "TK_BUILD_DIR":  "tk-main",
 
-    "TCLTLS_DOWNLOAD_URL":  "https://core.tcl-lang.org/tcltls/tarball/tcltls-main.tar.gz",
-    "TCLTLS_DOWNLOAD_FILE":  "tcltls-main.tar.gz",
-    "TCLTLS_DOWNLOAD_HASH":  "SKIP",
-    "TCLTLS_BUILD_DIR":  "tcltls-main",
+    "TCLTLS_DOWNLOAD_URL":  "https://core.tcl-lang.org/tcltls/uv/tcltls2.0.1.tar.gz",
+    "TCLTLS_DOWNLOAD_FILE":  "tcltls2.0.1.tar.gz",
+    "TCLTLS_DOWNLOAD_HASH":  "d5cb3af3f715818fc455811c652c3935",
+    "TCLTLS_BUILD_DIR":  "tcltls2.0.1",
 
     "CRITCL_DOWNLOAD_URL":  "https://github.com/andreas-kupries/critcl/archive/refs/tags/3.3.1.tar.gz",
     "CRITCL_DOWNLOAD_FILE":  "critcl-3.3.1.tar.gz",
@@ -48,10 +48,10 @@
     "TKTABLE_DOWNLOAD_HASH":  "0e3b34b3ccbe11c610d59ecef7fd1650",
     "TKTABLE_BUILD_DIR":  "Tktable2.12.2",
 
-    "TCLUDP_DOWNLOAD_URL":  "https://github.com/bohagan1/TclUDP/releases/download/tcludp-1-0-13/tcludp1.0.13.tar.gz",
-    "TCLUDP_DOWNLOAD_FILE":  "tcludp1.0.13.tar.gz",
-    "TCLUDP_DOWNLOAD_HASH":  "B98EC97C829FCA53FDC84EC9A4F15B6A",
-    "TCLUDP_BUILD_DIR":  "tcludp1.0.13",
+    "TCLUDP_DOWNLOAD_URL":  "https://github.com/bohagan1/TclUDP/releases/download/tcludp-1-0-14/tcludp1.0.14.tar.gz",
+    "TCLUDP_DOWNLOAD_FILE":  "tcludp1.0.14.tar.gz",
+    "TCLUDP_DOWNLOAD_HASH":  "799b3869f51e32bf58699c3fac82aec6",
+    "TCLUDP_BUILD_DIR":  "tcludp1.0.14",
 
     "TWAPI_DOWNLOAD_URL":  "https://github.com/apnadkarni/twapi/archive/refs/tags/v5.2.tar.gz",
     "TWAPI_DOWNLOAD_FILE":  "twapiv5.2.tar.gz",

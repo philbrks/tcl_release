@@ -48,10 +48,10 @@
     "TKTABLE_DOWNLOAD_HASH":  "0e3b34b3ccbe11c610d59ecef7fd1650",
     "TKTABLE_BUILD_DIR":  "Tktable2.12.2",
 
-    "TCLUDP_DOWNLOAD_URL":  "https://github.com/bohagan1/TclUDP/releases/download/tcludp-1-0-13/tcludp1.0.13.tar.gz",
-    "TCLUDP_DOWNLOAD_FILE":  "tcludp1.0.13.tar.gz",
-    "TCLUDP_DOWNLOAD_HASH":  "B98EC97C829FCA53FDC84EC9A4F15B6A",
-    "TCLUDP_BUILD_DIR":  "tcludp1.0.13",
+    "TCLUDP_DOWNLOAD_URL":  "https://github.com/bohagan1/TclUDP/releases/download/tcludp-1-0-14/tcludp1.0.14.tar.gz",
+    "TCLUDP_DOWNLOAD_FILE":  "tcludp1.0.14.tar.gz",
+    "TCLUDP_DOWNLOAD_HASH":  "799b3869f51e32bf58699c3fac82aec6",
+    "TCLUDP_BUILD_DIR":  "tcludp1.0.14",
 
     "TWAPI_DOWNLOAD_URL":  "https://github.com/apnadkarni/twapi/archive/refs/tags/v5.2.tar.gz",
     "TWAPI_DOWNLOAD_FILE":  "twapiv5.2.tar.gz",
