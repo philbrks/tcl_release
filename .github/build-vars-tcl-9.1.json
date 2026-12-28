@@ -18,10 +18,10 @@
     "TCLTLS_DOWNLOAD_HASH":  "d5cb3af3f715818fc455811c652c3935",
     "TCLTLS_BUILD_DIR":  "tcltls2.0.1",
 
-    "CRITCL_DOWNLOAD_URL":  "https://github.com/andreas-kupries/critcl/archive/refs/tags/3.3.1.tar.gz",
-    "CRITCL_DOWNLOAD_FILE":  "critcl-3.3.1.tar.gz",
-    "CRITCL_DOWNLOAD_HASH":  "9BFFB73D8D5B822D36D7EC78E197EF46",
-    "CRITCL_BUILD_DIR":  "critcl-3.3.1",
+    "CRITCL_DOWNLOAD_URL":  "https://github.com/andreas-kupries/critcl/archive/refs/heads/master.tar.gz",
+    "CRITCL_DOWNLOAD_FILE":  "critcl-master.tar.gz",
+    "CRITCL_DOWNLOAD_HASH":  "SKIP",
+    "CRITCL_BUILD_DIR":  "critcl-master",
 
     "TCLLIB_DOWNLOAD_URL":  "https://core.tcl-lang.org/tcllib/tarball/tcllib-main.tar.gz",
     "TCLLIB_DOWNLOAD_FILE":  "tcllib-main.tar.gz",
