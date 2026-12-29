@@ -45,7 +45,7 @@ function Do-Tcl-Tk {
       echo "Building Tk Target=`"$Target`""
       Push-Location $Env:TK_BUILD_DIR/win
       pwd
-      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=C:\Tcl-tk TCLDIR=..\..\$Env:TCL_BUILD_DIR
+      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=$Env:INSTALLDIR TCLDIR=..\..\$Env:TCL_BUILD_DIR
       if ($lastexitcode -ne 0) { throw "nmake exit code: $lastexitcode" }
     }
     finally { Pop-Location }
@@ -59,7 +59,7 @@ function Do-Libraries {
     try {
       echo "Building TDom Target=`"$Target`""
       Push-Location $Env:TDOM_BUILD_DIR/win
-      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=C:\Tcl-tk TCLDIR=..\..\$Env:TCL_BUILD_DIR
+      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=$Env:INSTALLDIR TCLDIR=..\..\$Env:TCL_BUILD_DIR
       if ($lastexitcode -ne 0) { throw "nmake exit code: $lastexitcode" }
     }
     finally { Pop-Location }
@@ -77,7 +77,7 @@ function Do-Libraries {
     try {
       echo "Building Img Target=`"$Target`""
       Push-Location  $Env:IMG_BUILD_DIR/win
-      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=C:\Tcl-tk TCLDIR=..\..\$Env:TCL_BUILD_DIR TKDIR=..\..\$Env:TK_BUILD_DIR
+      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=$Env:INSTALLDIR TCLDIR=..\..\$Env:TCL_BUILD_DIR TKDIR=..\..\$Env:TK_BUILD_DIR
       if ($lastexitcode -ne 0) { throw "nmake exit code: $lastexitcode" }
     }
     finally { Pop-Location }
@@ -86,7 +86,7 @@ function Do-Libraries {
     try {
       echo "Building TkTable Target=`"$Target`""
       Push-Location "$Env:TKTABLE_BUILD_DIR\win"
-      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=C:\Tcl-tk TCLDIR=..\..\$Env:TCL_BUILD_DIR TKDIR=..\..\$Env:TK_BUILD_DIR
+      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=$Env:INSTALLDIR TCLDIR=..\..\$Env:TCL_BUILD_DIR TKDIR=..\..\$Env:TK_BUILD_DIR
       if ($lastexitcode -ne 0) { throw "nmake exit code: $lastexitcode" }
     }
     finally {
@@ -97,7 +97,7 @@ function Do-Libraries {
     try {
       echo "Building TclUDP Target=`"$Target`""
       Push-Location "$Env:TCLUDP_BUILD_DIR\win"
-      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=C:\Tcl-tk TCLDIR=..\..\$Env:TCL_BUILD_DIR
+      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=$Env:INSTALLDIR TCLDIR=..\..\$Env:TCL_BUILD_DIR
       if ($lastexitcode -ne 0) { throw "nmake exit code: $lastexitcode" }
     }
     finally {
@@ -108,7 +108,7 @@ function Do-Libraries {
     try {
       echo "Building TWAPI Target=`"$Target`""
       Push-Location "$Env:TWAPI_BUILD_DIR\win"
-      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=C:\Tcl-tk
+      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=$Env:INSTALLDIR
       if ($lastexitcode -ne 0) { throw "nmake exit code: $lastexitcode" }
     }
     finally {
@@ -119,7 +119,7 @@ function Do-Libraries {
     try {
       echo "Building TkTreectrl Target=`"$Target`""
       Push-Location "$Env:TKTREECTRL_BUILD_DIR\win"
-      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=C:\Tcl-tk TCLDIR=..\..\$Env:TCL_BUILD_DIR TKDIR=..\..\$Env:TK_BUILD_DIR
+      &nmake -f makefile.vc $Target $Env:BUILD_CONFIG INSTALLDIR=$Env:INSTALLDIR TCLDIR=..\..\$Env:TCL_BUILD_DIR TKDIR=..\..\$Env:TK_BUILD_DIR
       if ($lastexitcode -ne 0) { throw "nmake exit code: $lastexitcode" }
     }
     finally {
@@ -155,6 +155,9 @@ try {
   Push-Location "$Env:TCLLIB_BUILD_DIR"
   echo "Building tcllibc"
   & $Env:TCLSH ./sak.tcl critcl
+  if ($lastexitcode -ne 0) { throw "tcllibc build exit code: $lastexitcode" }
+  # sak.tcl catches Tcl errors from critcl and can still exit 0, so check for the DLL too
+  if (!(Test-Path -Path "modules\tcllibc\*\tcllibc.dll")) { throw "tcllibc build did not produce tcllibc.dll" }
 
   echo "Installing tcllib"
   & $Env:TCLSH installer.tcl -no-gui -no-html -no-examples -pkgs -pkg-path $Env:INSTALLDIR/lib/$Env:TCLLIB_BUILD_DIR -no-apps -no-nroff -no-wait
