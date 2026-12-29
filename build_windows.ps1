@@ -157,7 +157,7 @@ try {
   & $Env:TCLSH ./sak.tcl critcl
 
   echo "Installing tcllib"
-  & $Env:TCLSH installer.tcl -no-gui -no-html -no-examples -pkgs -pkg-path $Env:INSTALLDIR/lib -no-apps -no-nroff -no-wait
+  & $Env:TCLSH installer.tcl -no-gui -no-html -no-examples -pkgs -pkg-path $Env:INSTALLDIR/lib/$Env:TCLLIB_BUILD_DIR -no-apps -no-nroff -no-wait
   if ($lastexitcode -ne 0) { throw "tcllib installer exit code: $lastexitcode" }
 }
 finally { Pop-Location }
@@ -166,7 +166,7 @@ try {
   Push-Location "$Env:TKLIB_BUILD_DIR"
 
   echo "Installing tklib"
-  & $Env:TCLSH installer.tcl -no-gui -no-html -no-examples -pkgs -pkg-path $Env:INSTALLDIR/lib -no-apps -no-nroff -no-wait
+  & $Env:TCLSH installer.tcl -no-gui -no-html -no-examples -pkgs -pkg-path $Env:INSTALLDIR/lib/$Env:TKLIB_BUILD_DIR -no-apps -no-nroff -no-wait
   if ($lastexitcode -ne 0) { throw "tklib installer exit code: $lastexitcode" }
 
 }
